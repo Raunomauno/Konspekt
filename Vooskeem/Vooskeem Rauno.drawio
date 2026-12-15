@@ -1,0 +1,105 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram name="Leht-1" id="qEX5OUvHhp1lTuK1_2VD">
+    <mxGraphModel dx="1090" dy="868" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3300" pageHeight="4681" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6rb-gS_IbwRJpSG6_ekq-1" target="6rb-gS_IbwRJpSG6_ekq-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-1" value="Tõusin voodist ja võtsin suuna kööki" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a0522d;strokeColor=#6D1F00;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="80" y="210" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6rb-gS_IbwRJpSG6_ekq-2" target="6rb-gS_IbwRJpSG6_ekq-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-2" value="Algus" style="ellipse;whiteSpace=wrap;html=1;fillColor=#647687;fontColor=#ffffff;strokeColor=#314354;" vertex="1" parent="1">
+          <mxGeometry x="80" y="70" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6rb-gS_IbwRJpSG6_ekq-5" target="6rb-gS_IbwRJpSG6_ekq-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-5" value="Avasin külmkapi ja võtsin sealt kevadrulliud" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a0522d;strokeColor=#6D1F00;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="80" y="320" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6rb-gS_IbwRJpSG6_ekq-6" target="6rb-gS_IbwRJpSG6_ekq-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-6" value="Avasin kevadrullide paki, võtsin sealt välja 10tk" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a0522d;strokeColor=#6D1F00;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="80" y="430" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6rb-gS_IbwRJpSG6_ekq-7" target="6rb-gS_IbwRJpSG6_ekq-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-7" value="Panin kevadrullid õhufritüüri" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a0522d;strokeColor=#6D1F00;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="70" y="550" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6rb-gS_IbwRJpSG6_ekq-11" target="6rb-gS_IbwRJpSG6_ekq-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-19" value="EI" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="6rb-gS_IbwRJpSG6_ekq-18">
+          <mxGeometry x="-0.0057" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6rb-gS_IbwRJpSG6_ekq-11" target="6rb-gS_IbwRJpSG6_ekq-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-25" value="JAH&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="6rb-gS_IbwRJpSG6_ekq-24">
+          <mxGeometry x="-0.275" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-11" value="Kas panin kevadrullid tagasi kappi" style="rhombus;whiteSpace=wrap;html=1;fillColor=#6d8764;fontColor=#ffffff;strokeColor=#3A5431;" vertex="1" parent="1">
+          <mxGeometry x="87.5" y="810" width="145" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6rb-gS_IbwRJpSG6_ekq-12" target="6rb-gS_IbwRJpSG6_ekq-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-12" value="Panen õhufritüürile 10 minutilise taimeri" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a0522d;strokeColor=#6D1F00;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="60" y="670" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-37" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6rb-gS_IbwRJpSG6_ekq-14" target="6rb-gS_IbwRJpSG6_ekq-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-14" value="Ootan kuni kevadrullid on fritüüris valminud&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" vertex="1" parent="1">
+          <mxGeometry x="75" y="1190" width="170" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6rb-gS_IbwRJpSG6_ekq-17">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="550" y="1070" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-17" value="Panen kevadrullid tagasi külmkappi" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a0522d;strokeColor=#6D1F00;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="330" y="845" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6rb-gS_IbwRJpSG6_ekq-21" target="6rb-gS_IbwRJpSG6_ekq-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" target="6rb-gS_IbwRJpSG6_ekq-21">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="550" y="1065" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-21" value="Panen õhufritüüri käima 10 minutiks" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a0522d;strokeColor=#6D1F00;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="70" y="1030" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-36" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6rb-gS_IbwRJpSG6_ekq-34" target="6rb-gS_IbwRJpSG6_ekq-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-34" value="Panen õhufritüüri kinni" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a0522d;strokeColor=#6D1F00;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="70" y="1320" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-39" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="6rb-gS_IbwRJpSG6_ekq-35" target="6rb-gS_IbwRJpSG6_ekq-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-35" value="Tõstan kevadrullid taldrikule" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a0522d;strokeColor=#6D1F00;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="70" y="1440" width="180" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="6rb-gS_IbwRJpSG6_ekq-38" value="Söön nad kõik ära." style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#a0522d;strokeColor=#6D1F00;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="70" y="1590" width="180" height="70" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
